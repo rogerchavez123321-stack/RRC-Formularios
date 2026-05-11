@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="main.css">
+    <title>Emapanadas Quequeras — Pedidos Online</title>
+  </head>
+
+  <body class="contenedor">
+    <header>
+      <h1>Empanadas Quequeras</h1>
+      <p>Pedidos online</p>
+    </header>
+    <main>
+      <form>
+        <h2>Tu pedido</h2>
+
+        <section>
+          <h3>Tus datos</h3>
+
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="telefono">Teléfono</label>
+          <input type="text" id="telefono" name="telefono">
+        </section>
+
+        <section>
+          <h3>Unidades</h3>
+
+          <input type="radio" id="chica" name="tamanio" value="chica">
+          <label for="chica">4 Empanadas</label>
+
+          <input type="radio" id="mediana" name="tamanio" value="mediana">
+          <label for="mediana">6 Empanadas</label>
+
+          <input type="radio" id="grande" name="tamanio" value="grande">
+          <label for="grande">12 Empanadas</label>
+        </section>
+
+        <section>
+          <h3>Tipo de empanada</h3>
+
+          <label for="masa">Elegí tu masa</label>
+          <select id="masa" name="masa" required>
+            <option value="">-- Elegí una --</option>
+            <option value="clasica">Clásica de Carne</option>
+            <option value="delgada">Rellena de Jamon Y Queso</option>
+            <option value="rellena">Rellena de Queque</option>
+          </select>
+        </section>
+
+        <section>
+          <h3>Bebidas</h3>
+
+          <input type="checkbox" id="Coca Cola" name="Bebida_CocaCola" value="Coca Cola">
+          <label for="mozzarella">Coca Cola</label>
+
+          <input type="checkbox" id="Sprite" name="Bebida_Sprite" value="Sprite">
+          <label for="jamon">Sprite</label>
+
+          <input type="checkbox" id="Jugo de Naranja(Levite)" name="Bebida_Levite" value="Naranja">
+          <label for="champignones">Jugo de Naranja(Levite)</label>
+
+          <input type="checkbox" id="Agua" name="Bebida_Agua" value="Agua">
+          <label for="aceitunas">Agua</label>
+
+          <input type="checkbox" id="Fanta" name="Bebida_Fanta" value="Fanta">
+          <label for="morron">Fanta</label>
+        </section>
+
+        <section>
+          <h3>Cantidad de Bebidas</h3>
+
+          <label for="cantidad">¿Cuántas Bebidas?</label>
+          <input type="number" id="cantidad" name="cantidad" min="0" max="5" value="1" required>
+        </section>
+
+        <section>
+          <h3>Comentarios</h3>
+
+          <label for="comentarios">¿Algo más que quieras avisarnos?</label>
+          <textarea id="comentarios" name="comentarios" rows="4"></textarea>
+        </section>
+
+        <button type="submit">Hacer pedido</button>
+      </form>
+    </main>
+
+    <footer>
+      <p>Empanadas Quequeras — Roger Chavez, Buenos Aires</p>
+    </footer>
+    
+  </body>
+</html>
